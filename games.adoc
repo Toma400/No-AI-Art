@@ -165,6 +165,12 @@ following gamedevs and see them posting showcases of new features from time to t
 | Horror Adventure
 | link:https://store.steampowered.com/app/2886380/Cryptica/[Steam]
 
+| Ghost Hand
+| link:https://x.com/GhostHandDev/status/2125615622348529890[Main Twitter post] and link:https://x.com/GhostHandDev/status/2125669400389050468[further clarification on code]
+.^| ❎
+| Platform Hack'n'slash / Metroidvania
+| link:https://store.steampowered.com/app/2563880/Ghost_Hand/[Steam]
+
 | Hear Tell of Hauntings
 | link:https://x.com/sean_gause/status/1942836650129908009[Twitter post]  +
   Frequent criticism of AI on social media
